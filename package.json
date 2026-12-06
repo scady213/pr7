@@ -1,0 +1,12 @@
+{
+  "name": "pr7-mongodb-basics",
+  "version": "1.0.0",
+  "description": "Практичне завдання № 7 — Налаштування та базові операції MongoDB",
+  "main": "mongo_setup.js",
+  "scripts": {
+    "start": "node mongo_setup.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.11.0"
+  }
+}
